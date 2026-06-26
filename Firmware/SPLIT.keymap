@@ -1,0 +1,14 @@
+# Enable ZMK Bluetooth wireless functionality
+CONFIG_ZMK_BLE=y
+
+# Increase Bluetooth transmit power for a more stable connection
+CONFIG_BT_CTLR_TX_PWR_PLUS_8=y
+
+# Enable deep sleep support to conserve battery
+CONFIG_ZMK_SLEEP=y
+
+# Milliseconds of inactivity before entering deep sleep (30 minutes)
+CONFIG_ZMK_IDLE_SLEEP_TIMEOUT=1800000
+
+# Keyboard Name
+CONFIG_ZMK_KEYBOARD_NAME="Custom 84 BT"
