@@ -2,6 +2,8 @@
 
 A custom wireless split mechanical keyboard powered by the nRF52840. Features an ergonomic split layout, OLED display on each half, rotary encoders, and a fully custom PCB and enclosure.
 
+I made this project because I wanted to try something new, and there just so happened to be a guide on it, so I just followed it.
+
 This project follows the Stasis Split Keyboard guide.
 
 ## 3D Model
@@ -33,3 +35,23 @@ Made in KiCad
 | 806kΩ Resistor                | Battery Circuit    |        1 |         Included | LCSC        | N/A                                                   |
 | 2MΩ Resistor                  | Battery Circuit    |        1 |         Included | LCSC        | N/A                                                   |
 | Miscellaneous LCSC Components | Passive Components |        1 |             1.91 | LCSC        | N/A                                                   |
+
+## Assembly Instructions:
+
+### 1. PCB
+ - Follow the schematic.
+ - The only non-diode smd components are the resistors for the voltage divider.
+ - The Pro Micro should be soldered with a gap large enough for the battery to fit underneath.
+ - The OLED goes right above the Pro Micro
+
+### 2. CASE
+ - Screw in the pcb to the bottom case (CaseBottomR/L.stl), using heat set inserts and M3 bolts.
+ - Rest the plate (CasePlateR/L.stl) on top of the pcb. The switches are hotswappabe.
+ - Put in the switches.
+
+### 3. Everything Else
+ - Put the keycaps on.
+ - Put the encoder knob on. (Knob.stl)
+
+### 4. Firmware
+ - Upload the Firmware in this repo to each side.
